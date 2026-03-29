@@ -1,0 +1,111 @@
+:root {
+    /* Color Palette - Dark Theme */
+    --bg-primary: #0a0a1a;
+    --bg-secondary: #111128;
+    --bg-card: #1a1a3e;
+    --bg-card-hover: #222255;
+    --bg-elevated: #252550;
+    --bg-input: #1e1e42;
+    
+    --text-primary: #f0f0ff;
+    --text-secondary: #9494c0;
+    --text-muted: #6a6a90;
+    --text-inverse: #0a0a1a;
+
+    /* Accent Colors */
+    --accent-primary: #6c5ce7;
+    --accent-primary-light: #a29bfe;
+    --accent-primary-dark: #4834d4;
+    --accent-secondary: #00cec9;
+    --accent-success: #00b894;
+    --accent-warning: #fdcb6e;
+    --accent-danger: #e17055;
+    --accent-info: #74b9ff;
+
+    /* Subject Colors */
+    --color-physics: #ff6b6b;
+    --color-chemistry: #4ecdc4;
+    --color-maths: #45b7d1;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, #6c5ce7, #a29bfe);
+    --gradient-physics: linear-gradient(135deg, #e17055, #ff6b6b);
+    --gradient-chemistry: linear-gradient(135deg, #00b894, #4ecdc4);
+    --gradient-maths: linear-gradient(135deg, #0984e3, #45b7d1);
+    --gradient-card: linear-gradient(145deg, rgba(108,92,231,0.1), rgba(0,206,201,0.05));
+    --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+    --gradient-hero: linear-gradient(180deg, #0a0a1a 0%, #1a1a3e 50%, #0a0a1a 100%);
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+
+    /* Border Radius */
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 50%;
+
+    /* Shadows */
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.5);
+    --shadow-glow: 0 0 20px rgba(108,92,231,0.3);
+    --shadow-glow-sm: 0 0 10px rgba(108,92,231,0.2);
+
+    /* Typography */
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+    --text-4xl: 2.5rem;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-base: 250ms ease;
+    --transition-slow: 400ms ease;
+    --transition-spring: 500ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+    /* Z-Index */
+    --z-nav: 100;
+    --z-modal: 200;
+    --z-toast: 300;
+    --z-tooltip: 400;
+
+    /* Nav */
+    --nav-height: 72px;
+}
+
+[data-theme="light"] {
+    --bg-primary: #f5f5ff;
+    --bg-secondary: #eeeef8;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f0f0ff;
+    --bg-elevated: #ffffff;
+    --bg-input: #eeeef8;
+    
+    --text-primary: #1a1a3e;
+    --text-secondary: #5a5a80;
+    --text-muted: #8a8ab0;
+    --text-inverse: #f0f0ff;
+
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+    --shadow-md: 0 4px 16px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+    --shadow-glow: 0 0 20px rgba(108,92,231,0.15);
+    --shadow-glow-sm: 0 0 10px rgba(108,92,231,0.1);
+
+    --gradient-card: linear-gradient(145deg, rgba(108,92,231,0.06), rgba(0,206,201,0.03));
+    --gradient-glass: linear-gradient(135deg, rgba(255,255,255,0.8), rgba(255,255,255,0.4));
+    --gradient-hero: linear-gradient(180deg, #f5f5ff 0%, #eeeef8 50%, #f5f5ff 100%);
+}
